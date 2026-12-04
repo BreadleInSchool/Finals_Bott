@@ -1,0 +1,45 @@
+:root {
+  --ion-color-primary: #789568;
+  --ion-color-primary-rgb: 120, 149, 104;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #6a835c;
+  --ion-color-primary-tint: #869f78;
+
+  --ion-color-secondary: #e8c66c;
+  --ion-color-secondary-rgb: 232, 198, 108;
+  --ion-color-secondary-contrast: #352b16;
+  --ion-color-secondary-contrast-rgb: 53, 43, 22;
+  --ion-color-secondary-shade: #ccae5f;
+  --ion-color-secondary-tint: #eacc7b;
+
+  --ion-background-color: #fbf8ef;
+  --ion-text-color: #302f28;
+  --store-cream: #fbf8ef;
+  --store-ink: #302f28;
+  --store-green: #789568;
+  --store-yellow: #e8c66c;
+  --store-muted: #716f64;
+}
+
+.ion-color-primary {
+  --ion-color-base: var(--ion-color-primary);
+  --ion-color-base-rgb: var(--ion-color-primary-rgb);
+  --ion-color-contrast: var(--ion-color-primary-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-primary-contrast-rgb);
+  --ion-color-shade: var(--ion-color-primary-shade);
+  --ion-color-tint: var(--ion-color-primary-tint);
+}
+
+.ion-color-secondary {
+  --ion-color-base: var(--ion-color-secondary);
+  --ion-color-base-rgb: var(--ion-color-secondary-rgb);
+  --ion-color-contrast: var(--ion-color-secondary-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-secondary-contrast-rgb);
+  --ion-color-shade: var(--ion-color-secondary-shade);
+  --ion-color-tint: var(--ion-color-secondary-tint);
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+}

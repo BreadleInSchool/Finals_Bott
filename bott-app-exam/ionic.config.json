@@ -1,0 +1,7 @@
+{
+  "name": "bott-app-exam",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
