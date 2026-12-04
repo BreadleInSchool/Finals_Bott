@@ -61,7 +61,7 @@
 }
 
 .home-hero .eyebrow {
-  color: #000;
+  color: var(--store-yellow);
 }
 
 .home-hero h1 {
