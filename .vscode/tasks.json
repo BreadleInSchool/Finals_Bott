@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start bakery app",
+			"type": "shell",
+			"command": "npm --prefix bott-app-exam run dev -- --host 0.0.0.0",
+			"isBackground": true
+		}
+	]
+}

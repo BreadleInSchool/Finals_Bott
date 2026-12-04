@@ -30,7 +30,7 @@
 
 .detail-card h2 {
   margin: 0 0 12px;
-  color: var(--store-green);
+  color: #000;
   font-size: 1.25rem;
   font-weight: 600;
 }
@@ -45,7 +45,7 @@
 
 .detail-card a,
 .image-credits a {
-  color: #526e45;
+  color: #000;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
@@ -81,7 +81,8 @@
 .contact-field {
   --background: #fbf8ef;
   --border-radius: 10px;
-  --color: var(--store-ink);
+  --color: #000;
+  --placeholder-color: #000;
   --padding-start: 14px;
   --padding-end: 14px;
   font-family: Arial, sans-serif;

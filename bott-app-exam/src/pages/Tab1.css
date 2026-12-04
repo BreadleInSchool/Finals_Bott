@@ -47,12 +47,12 @@
   width: min(1100px, 100%);
   margin: 0 auto;
   padding: 90px 7vw;
-  color: #fffdf6;
+  color: #000;
 }
 
 .eyebrow {
   margin: 0 0 14px;
-  color: var(--store-green);
+  color: #000;
   font-family: Arial, sans-serif;
   font-size: 0.76rem;
   font-weight: 700;
@@ -61,12 +61,13 @@
 }
 
 .home-hero .eyebrow {
-  color: #e8c66c;
+  color: #000;
 }
 
 .home-hero h1 {
   max-width: 650px;
   margin: 0;
+  color: #fff;
   font-size: clamp(3rem, 8vw, 6.4rem);
   font-weight: 500;
   line-height: 0.98;
@@ -75,7 +76,7 @@
 .home-hero-copy > p:not(.eyebrow) {
   max-width: 460px;
   margin: 24px 0 30px;
-  color: rgb(255 253 246 / 88%);
+  color: #fff;
   font-family: Arial, sans-serif;
   font-size: 1.08rem;
   line-height: 1.7;
@@ -84,7 +85,7 @@
 .store-button {
   --background: var(--store-green);
   --background-hover: #667f58;
-  --color: #fff;
+  --color: #000;
   font-family: Arial, sans-serif;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -164,7 +165,7 @@
 .store-footer {
   padding: 25px 20px;
   background: #eeebdf;
-  color: #68675e;
+  color: #000;
   font-family: Arial, sans-serif;
   font-size: 0.82rem;
   line-height: 1.6;

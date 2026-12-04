@@ -39,6 +39,8 @@ jobs:
 
       - name: Build site
         working-directory: bott-app-exam
+        env:
+          VITE_BASE_PATH: /Finals_Bott/
         run: npm run build
 
       - name: Upload Pages artifact

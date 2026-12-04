@@ -1,9 +1,9 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'io.ionic.starter',
-  appName: 'bott-app-exam',
-  webDir: 'dist'
+  appId: 'com.ylena.breadstore',
+  appName: "Ylena's Bread Store",
+  webDir: 'dist',
 };
 
 export default config;
